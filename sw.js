@@ -1,5 +1,5 @@
 // AHT portal shell only. Never caches other apps, records, or authentication.
-const CACHE='aht-portal-shell-2027-r1';
+const CACHE='aht-portal-shell-2027-r2';
 const ROOT=new URL('./',self.location.href);
 const FILES=['./','./index.html','./manifest.webmanifest','./assets/wallpaper.png','./assets/AHT_192.png','./assets/AHT_512.png','./assets/IHR_192.png','./assets/FPA_192.png','./assets/TASK_192.png','./assets/QCM_192.png','./assets/TSC_192.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
