@@ -1,123 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Acute - Main Portal</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #0f172a;
-      --accent: #3b82f6;
-      --bg: #f8fafc;
-      --text-main: #1e293b;
-      --text-mut: #64748b;
-      --line: #e2e8f0;
-    }
-    * { box-sizing: border-box; font-family: 'Inter', system-ui, sans-serif; margin: 0; padding: 0; }
-    body { background: var(--bg); color: var(--text-main); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
-    
-    .portal-container { max-width: 1320px; width: 100%; text-align: center; }
-    
-    .header { margin-bottom: 48px; display: flex; flex-direction: column; align-items: center; }
-    .header img { height: 80px; width: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin-bottom: 16px; background: #fff; padding: 8px; }
-    .header h1 { font-size: 28px; font-weight: 700; color: var(--primary); letter-spacing: -0.5px; }
-    .header p { color: var(--text-mut); font-size: 15px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
-
-    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
-    
-    .app-card {
-      background: #fff; border: 1px solid var(--line); border-radius: 20px;
-      padding: 32px 24px; text-decoration: none; color: inherit;
-      display: flex; flex-direction: column; align-items: center; gap: 16px;
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
-      position: relative; overflow: hidden;
-    }
-    .app-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); border-color: var(--accent); }
-    
-    .icon-box { width: 64px; height: 64px; border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px; }
-    .icon-box svg { width: 32px; height: 32px; }
-    
-    .app-card h2 { font-size: 20px; font-weight: 700; color: var(--primary); }
-    .app-card p { font-size: 14px; color: var(--text-mut); line-height: 1.5; }
-
-    /* Theme Colors for Icons */
-    .theme-task { background: #eff6ff; color: #3b82f6; }
-    .theme-ihr { background: #fef2f2; color: #ef4444; } /* Red for Rejection */
-    .theme-fpa { background: #f0fdf4; color: #22c55e; } /* Green for Approval */
-    .theme-label { background: #fff7ed; color: #f97316; } /* Orange for Label */
-
-    .theme-complaint { background: #f5f3ff; color: #7c3aed; }
-
-    @media (max-width: 768px) {
-      .cards-grid { grid-template-columns: 1fr; }
-      .header img { height: 64px; }
-      .header h1 { font-size: 24px; }
-    }
-  </style>
-</head>
-<body>
-
-  <div class="portal-container">
-    
-    <!-- HEADER WITH LOGO -->
-    <div class="header">
-      <img src="https://lh3.googleusercontent.com/d/1NOLvH2TcW2S3LO5IVIRNof31NPXniwdq" alt="Acute Logo">
-      <h1>Acute</h1>
-      <p>Main Portal</p>
-    </div>
-
-    <!-- 5 APP LINKS -->
-    <div class="cards-grid">
-      
-      <!-- 1. TASK REMINDER -->
-      <a href="https://script.google.com/macros/s/AKfycbyVyGBPe2IB8ON6EtAtqq8dO-EG6xffLDz4NgXQxGjl2hmD-yAJZ-4qU91x569vCajO/exec" target="_blank" class="app-card">
-        <div class="icon-box theme-task">
-          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
-        </div>
-        <h2>Task Reminder</h2>
-        <p>Manage daily, monthly, and quarterly tasks. Track document validation progress.</p>
-      </a>
-
-      <!-- 2. IHR SYSTEM -->
-      <a href="https://ahtportalsystem-droid.github.io/IHR-acute/" target="_blank" class="app-card">
-        <div class="icon-box theme-ihr">
-          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
-        </div>
-        <h2>IHR System</h2>
-        <p>In-house Rejection Monitor. Track, analyze, and manage internal rejection data.</p>
-      </a>
-
-      <!-- 3. FPA SYSTEM -->
-      <a href="https://ahtportalsystem-droid.github.io/EOLTFPA/" target="_blank" class="app-card">
-        <div class="icon-box theme-fpa">
-          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-        </div>
-        <h2>FPA System</h2>
-        <p>First Piece Approval for EOLT. Streamline the approval process for new parts.</p>
-      </a>
-
-      <!-- 4. TSC LABEL EDITOR -->
-      <a href="https://ahtportalsystem-droid.github.io/LEBALEDITOR/" target="_blank" class="app-card">
-        <div class="icon-box theme-label">
-          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5a2 2 0 011.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A2 2 0 013 12V7a4 4 0 014-4z"></path></svg>
-        </div>
-        <h2>TSC Label Editor</h2>
-        <p>Design labels with drag and drop. Generate ready-to-print TSPL code.</p>
-      </a>
-
-      <!-- 5. COMPLAINT MONITORING -->
-      <a href="https://acute-complaint-monitor-2027.branchingaisle32.chatgpt.site/" target="_blank" rel="noopener noreferrer" class="app-card">
-        <div class="icon-box theme-complaint">
-          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H6a2 2 0 00-2 2v13a2 2 0 002 2h12a2 2 0 002-2V7a2 2 0 00-2-2h-3M9 3h6v4H9zM8 12h8M8 16h8"></path></svg>
-        </div>
-        <h2>Complaint Monitoring</h2>
-        <p>Manage customer and supplier complaints, track corrective actions and closure status.</p>
-      </a>
-
-    </div>
-  </div>
-
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AHT Central Management System 2027</title>
+<meta name="theme-color" content="#071a38"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/AHT_192.png"><link rel="apple-touch-icon" href="assets/AHT_192.png">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:#edf5ff;background:#06152b url('assets/wallpaper.png') center/cover fixed no-repeat;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(105deg,#031022ed,#071a38c2 45%,#0410227a);z-index:-1}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.wrap{max-width:1220px;margin:auto;padding:28px 30px 20px}.head{display:flex;align-items:center;gap:18px;justify-content:space-between;border-bottom:1px solid #99c6ff36;padding-bottom:18px}.brand{display:flex;align-items:center;gap:14px}.brand img{width:70px;height:70px;border-radius:15px}.wordmark{font-size:29px;font-weight:850;letter-spacing:1.2px;line-height:1}.wordmark b{color:#ff943c}.tagline{font-size:12px;color:#b8cce4;margin-top:5px}.install{padding:10px 17px;border:1px solid #9bc5fa50;background:#14315d95;color:#eaf5ff;border-radius:9px}
+.hero{padding:28px 0 24px}.hero h1{font-size:clamp(29px,4.6vw,54px);line-height:1.06;letter-spacing:-1.5px;margin:0 0 10px;max-width:850px}.hero p{margin:0;color:#bed2ed;font-size:15px}
+.apps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px}.app{min-height:222px;background:linear-gradient(145deg,#16305acc,#04132cf0);border:1px solid #a1c9ff41;border-top:3px solid var(--accent);border-radius:15px;padding:19px 15px 15px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 8px 25px #02081755;transition:transform .16s,border-color .16s}.app:hover,.app:focus-visible{transform:translateY(-3px);border-color:var(--accent)}.app img{width:86px;aspect-ratio:1;object-fit:contain;border-radius:13px}.app h2{font-size:17px;line-height:1.25;margin:13px 0 4px}.app p{font-size:12px;margin:0 0 14px;color:#bfd1e6}.open{margin-top:auto;display:flex;align-items:center;justify-content:space-between;width:100%;color:var(--accent);font-weight:700;font-size:13px}.guardian{margin:24px 0 0;background:#061a35e8;border:1px solid #6aabfc57;border-radius:15px;padding:21px}.guardian-title{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}.guardian h2{font-size:20px;margin:0;letter-spacing:.1px}.guardian p{margin:3px 0 0;color:#b3c6df;font-size:13px}.guardian-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}.backup{padding:13px;border:1px solid #7faee832;border-radius:10px;background:#17325a5e}.backup b{display:block;font-size:14px}.backup small{display:block;margin-top:5px;color:#b3c6df}.good{color:#72efb9}.pending{color:#f6cb72}.status-note{font-size:11px!important;margin-top:12px!important}.admin{display:inline-block;font-size:13px;border:1px solid #80b7fb70;padding:8px 12px;border-radius:8px;color:#a9d1ff}.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#9eafc5;font-size:11px;padding:17px 0}.installhelp{max-width:460px;border:1px solid #82b3f2;background:#071a38;color:#eaf5ff;border-radius:12px;padding:25px}.installhelp::backdrop{background:#010b1dcc}.installhelp button{color:#eaf5ff;background:#1f4678;border:0;padding:8px 16px;border-radius:7px}
+@media(max-width:1000px){.apps{grid-template-columns:repeat(3,minmax(0,1fr))}.guardian-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.wrap{padding:16px}.head{gap:10px}.brand img{width:49px;height:49px}.wordmark{font-size:23px}.tagline{font-size:10px}.install{font-size:12px;padding:8px}.hero{padding:24px 0 18px}.apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.app{min-height:188px;padding:12px}.app img{width:68px}.app h2{font-size:15px}.guardian{padding:16px}.backup{padding:10px}.guardian h2{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<main class="wrap"><header class="head"><div class="brand"><img src="assets/AHT_192.png" alt="AHT Infinity X"><div><div class="wordmark"><b>A</b>CUTE</div><div class="tagline">Innovation is here</div></div></div><button class="install" id="install">Install portal</button></header>
+<section class="hero"><h1>AHT Central Management<br>System 2027</h1><p>Acute Harness Technologies · Unified Digital Quality Platform</p></section>
+<nav class="apps" aria-label="Software">
+<a class="app" style="--accent:#26d9ff" href="https://ahtportalsystem-droid.github.io/IHR-acute/"><img src="assets/IHR_192.png" alt=""><h2>Daily IHR Monitoring</h2><p>Inspection and rejection records</p><span class="open">Open software <span aria-hidden="true">→</span></span></a>
+<a class="app" style="--accent:#36efa4" href="https://ahtportalsystem-droid.github.io/EOLTFPA/"><img src="assets/FPA_192.png" alt=""><h2>Digital FPA</h2><p>First-piece approval records</p><span class="open">Open software <span aria-hidden="true">→</span></span></a>
+<a class="app" style="--accent:#bb8aff" href="https://script.google.com/macros/s/AKfycbyVyGBPe2IB8ON6EtAtqq8dO-EG6xffLDz4NgXQxGjl2hmD-yAJZ-4qU91x569vCajO/exec"><img src="assets/TASK_192.png" alt=""><h2>Task Reminder</h2><p>Tasks and follow-ups</p><span class="open">Open software <span aria-hidden="true">→</span></span></a>
+<a class="app" style="--accent:#ff5276" href="https://acute-complaint-monitor-2027.ahtportalsystem.workers.dev/"><img src="assets/QCM_192.png" alt=""><h2>Complaint Monitor</h2><p>Customer and supplier quality</p><span class="open">Open software <span aria-hidden="true">→</span></span></a>
+<a class="app" style="--accent:#ffd264" href="https://ahtportalsystem-droid.github.io/LEBALEDITOR/"><img src="assets/TSC_192.png" alt=""><h2>TSC Label Editor</h2><p>Label design and printing</p><span class="open">Open software <span aria-hidden="true">→</span></span></a>
+</nav>
+<section class="guardian"><div class="guardian-title"><div><h2>AHT Data Guardian 360</h2><p>Backup and recovery control centre</p></div><a class="admin" href="https://drive.google.com/drive/folders/1qjlHV-gtExHg1thgueCDIgvXQ85cPfKv" target="_blank" rel="noopener noreferrer">Company backup folder ↗</a></div>
+<div class="guardian-grid"><div class="backup"><b>Complaint Monitor</b><small class="good">1-minute Google Sheets sync configured</small></div><div class="backup"><b>Google Drive</b><small class="good">Nightly backup configured</small></div><div class="backup"><b>D: Drive</b><small class="pending">Local agent not yet installed</small></div><div class="backup"><b>OneDrive</b><small class="pending">Approval and local setup pending</small></div></div><p class="status-note">Configuration as verified on 30 Dec 2026; not a real-time health indicator. Sign in to the company backup folder for actual backup history.</p>
+</section><footer class="footer"><span>© Acute Harness Technologies</span><span>Company quality systems · 2027</span></footer></main>
+<dialog class="installhelp" id="help"><h2>Install AHT portal</h2><p>On Chrome or Edge, open the browser menu and choose Install app or Add to Home screen. On iPhone, use Safari → Share → Add to Home Screen.</p><p>If installation is not available, open this same link in your browser. Each software opens at its independent link.</p><button id="close">Close</button></dialog>
+<script>
+let installPrompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;});document.getElementById('install').onclick=async()=>{if(installPrompt){await installPrompt.prompt();installPrompt=null;}else{document.getElementById('help').showModal()}};document.getElementById('close').onclick=()=>document.getElementById('help').close();if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').then(r=>r.update()).catch(()=>{});}
+</script></body></html>
