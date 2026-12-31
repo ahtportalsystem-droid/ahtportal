@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AHT Central Management System 2027</title>
-<meta name="theme-color" content="#071a38"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/ACUTE_Portal_Final_192.png"><link rel="apple-touch-icon" href="assets/ACUTE_Portal_Final_192.png">
+<meta name="theme-color" content="#071a38"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ACUTE_Original_192.png"><link rel="apple-touch-icon" href="ACUTE_Original_192.png">
 <style>
 *{box-sizing:border-box}html{color-scheme:dark}
 body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:#edf5ff;background:#06152b url('assets/wallpaper.png') center/cover fixed no-repeat;min-height:100vh}
@@ -23,8 +23,9 @@ body:before{content:"";position:fixed;inset:0;background:linear-gradient(105deg,
 <a class="app" style="--accent:#ffd264" href="https://ahtportalsystem-droid.github.io/LEBALEDITOR/"><img src="assets/TSC_192.png" alt=""><h2>TSC Label Editor</h2><p>Label design and printing</p></a>
 </nav>
 </main>
-<dialog class="installhelp" id="help"><h2>Install AHT portal</h2><p>On Chrome or Edge, open the browser menu and choose Install app or Add to Home screen. On iPhone, use Safari → Share → Add to Home Screen.</p><p>If installation is not available, open this same link in your browser. Each software opens at its independent link.</p><button id="close">Close</button></dialog>
+<dialog class="installhelp" id="help"><h2>Install AHT portal</h2><p>On Chrome or Edge, open the browser menu and choose Install app or Add to Home screen. On iPhone, use Safari → Share → Add to Home Screen.</p><p>Install each software separately: open its card, then use the browser’s Install app / Add to Home screen option.</p><p><a href="./task.html" style="text-decoration:underline;color:#b5d9ff">Install Task Reminder shortcut</a> (opens the existing Google app).</p><button id="close">Close</button></dialog>
 <script>
 let installPrompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;});document.getElementById('install').onclick=async()=>{if(installPrompt){await installPrompt.prompt();installPrompt=null;}else{document.getElementById('help').showModal()}};document.getElementById('close').onclick=()=>document.getElementById('help').close();if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').then(r=>r.update()).catch(()=>{});}
 </script></body></html>
+
 

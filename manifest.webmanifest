@@ -1,1 +1,2 @@
-{"id":"./","name":"AHT Central Management System 2027","short_name":"AHT Portal","start_url":"./","scope":"./","display":"standalone","background_color":"#071a38","theme_color":"#071a38","icons":[{"src":"assets/ACUTE_Portal_Final_192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"assets/ACUTE_Portal_Final_512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+{"id":"./","name":"AHT Central Management System 2027","short_name":"AHT Portal","start_url":"./","scope":"./","display":"standalone","background_color":"#071a38","theme_color":"#071a38","icons":[{"src":"ACUTE_Original_192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"ACUTE_Original_512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+
